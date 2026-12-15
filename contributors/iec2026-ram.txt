@@ -1,0 +1,23 @@
+QUEST 2: WHO'S BEHIND THE CONTROLLER?
+• Name: vamsidhar
+• Favourite Games: Subway Surfers 
+• Experience in GameDev:complete beginner
+• Most Excited to Learn: How smooth controls, sound effects
+• Fun Fact / Quirky Hobby: experimenting with cool visual transitions 
+QUEST 1: FIND THE SECRET SAUCE!
+Chosen Game: Subway Surfers
+1. Visual Magic: Hoverboard Crash Explosion & Coin Sparkles
+	• What happens: When you crash while riding a hoverboard, the board explodes in a burst of sparks and clears nearby obstacles instead of ending your run. Coins also spin and shine brightly on the tracks.
+	• Why it feels satisfying: The explosion animation turns a near-death mistake into an epic save, keeping your momentum alive without interrupting the flow.
+2. Sound Goodies: Rising Pitch Coin & Jetpack Audio Cues
+	• What happens: Collecting a line of coins plays a crisp, ascending musical chime, while grabbing a Jetpack blasts a punchy whoosh sound as you launch into the sky.
+	• Why it feels satisfying: The rising pitch builds instant excitement and rewards staying on a clean line, while the audio cues let you feel power-ups without even reading text.
+3. Movement Matters: Snappy Lane-Switching & Mid-Air Cancel
+	• What happens: Swiping left, right, up, or down moves the character instantly between tracks, and swiping down mid-jump immediately slams the character back to the ground.
+	• Why it feels satisfying: Zero input lag and the ability to cancel jumps mid-air make high-speed dodging feel completely under your control, even when trains are flying at you.
+4. Instant Feedback: Stumble Warning & Guard Chase
+	• What happens: Clipping the side of a train makes your character stumble, triggers a quick camera shake, and brings the Guard and his dog right behind you on screen.
+	• Why it feels satisfying: The game immediately communicates danger visually and physically without instantly punishing you, creating an intense rush to recover.
+5. Little Rewards: Mystery Boxes, High Score Pop-Ups & Multiplier Boosts
+	• What happens: Passing your friend's high score triggers a live banner mid-run, and opening Mystery Boxes shakes the box before bursting open with trophies, keys, or character tokens.
+	• Why it feels satisfying: Live score banners give an instant dopamine hit mid-game, and the suspenseful Mystery Box opening animation makes every reward feel special.
